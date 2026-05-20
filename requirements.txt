@@ -1,0 +1,24 @@
+# Customer Segmentation Project — Dependencies
+# Install with: pip install -r requirements.txt
+
+# Core data science
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Visualisation
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Machine learning
+scikit-learn>=1.3.0
+
+# Scientific computing (for dendrogram)
+scipy>=1.10.0
+
+# Jupyter environment
+jupyter>=1.0.0
+ipykernel>=6.0.0
+nbformat>=5.7.0
+
+# Optional: enhanced progress bars
+tqdm>=4.65.0
